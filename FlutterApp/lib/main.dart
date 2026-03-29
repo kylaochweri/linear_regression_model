@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:http/http.dart' as http;
 
-const String apiBaseUrl = 'http://10.0.2.2:8000';
+const String apiBaseUrl = 'https://linear-regression-model-6jmm.onrender.com';
 
 const Color kPrimary = Color(0xFF4F46E5);
 const Color kSecondary = Color(0xFF14B8A6);
