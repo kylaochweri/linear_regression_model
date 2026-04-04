@@ -1,6 +1,5 @@
 # Depression Predictor App
-DEMO VIDEO: <video controls src="DEMO VIDEO.mp4" title="Title"></video>
-
+DEMO VIDEO:(https://drive.google.com/file/d/1ZHN99In-66It4GCcMLgBO1L5kaq0HVL7/view?usp=sharing)
 This repository is a full-stack depression prediction project with three main components:
 
 - `FlutterApp/`: the Flutter mobile application for data entry and displaying predictions.
